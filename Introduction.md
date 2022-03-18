@@ -1,1 +1,1 @@
-This application was created for INFO 3200 Allocation 3.
+This application was created for INFO 3200 assignment 3.
