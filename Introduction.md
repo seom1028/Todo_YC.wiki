@@ -1,1 +1,1 @@
-Hello
+This application was created for INFO 3200 Allocation 3.
